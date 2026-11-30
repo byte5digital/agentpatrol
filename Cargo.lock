@@ -19,7 +19,7 @@ checksum = "320119579fcad9c21884f5c4861d16174d0e06250625266f50fe6898340abefa"
 
 [[package]]
 name = "agentpatrol"
-version = "0.1.0-rc.1"
+version = "0.1.0-rc.2"
 dependencies = [
  "agentpatrol-adapter-claude-code",
  "agentpatrol-adapter-codex",
@@ -32,7 +32,7 @@ dependencies = [
 
 [[package]]
 name = "agentpatrol-adapter-claude-code"
-version = "0.1.0-rc.1"
+version = "0.1.0-rc.2"
 dependencies = [
  "agentpatrol-adapter-workspace",
  "agentpatrol-core",
@@ -41,7 +41,7 @@ dependencies = [
 
 [[package]]
 name = "agentpatrol-adapter-codex"
-version = "0.1.0-rc.1"
+version = "0.1.0-rc.2"
 dependencies = [
  "agentpatrol-adapter-workspace",
  "agentpatrol-core",
@@ -52,7 +52,7 @@ dependencies = [
 
 [[package]]
 name = "agentpatrol-adapter-conformance"
-version = "0.1.0-rc.1"
+version = "0.1.0-rc.2"
 dependencies = [
  "agentpatrol-adapter-claude-code",
  "agentpatrol-adapter-codex",
@@ -64,7 +64,7 @@ dependencies = [
 
 [[package]]
 name = "agentpatrol-adapter-workspace"
-version = "0.1.0-rc.1"
+version = "0.1.0-rc.2"
 dependencies = [
  "agentpatrol-core",
  "gix-config",
@@ -75,7 +75,7 @@ dependencies = [
 
 [[package]]
 name = "agentpatrol-core"
-version = "0.1.0-rc.1"
+version = "0.1.0-rc.2"
 dependencies = [
  "agentpatrol-core",
  "getrandom 0.4.3",
@@ -94,7 +94,7 @@ dependencies = [
 
 [[package]]
 name = "agentpatrol-daemon"
-version = "0.1.0-rc.1"
+version = "0.1.0-rc.2"
 dependencies = [
  "agentpatrol-adapter-claude-code",
  "agentpatrol-adapter-codex",
@@ -119,7 +119,7 @@ dependencies = [
 
 [[package]]
 name = "agentpatrol-ipc"
-version = "0.1.0-rc.1"
+version = "0.1.0-rc.2"
 dependencies = [
  "agentpatrol-core",
  "interprocess",
@@ -130,7 +130,7 @@ dependencies = [
 
 [[package]]
 name = "agentpatrol-menubar"
-version = "0.1.0-rc.1"
+version = "0.1.0-rc.2"
 dependencies = [
  "agentpatrol-adapter-claude-code",
  "agentpatrol-adapter-codex",
@@ -156,7 +156,7 @@ dependencies = [
 
 [[package]]
 name = "agentpatrol-xtask"
-version = "0.1.0-rc.1"
+version = "0.1.0-rc.2"
 dependencies = [
  "agentpatrol-adapter-claude-code",
  "agentpatrol-adapter-codex",

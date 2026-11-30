@@ -68,7 +68,7 @@ security-framework-sys = "2.17.0"
 [dev-dependencies]
 # The fixture homes the daemon's own tests scan. A test never goes near the
 # real home.
-agentpatrol-adapter-conformance = { version = "0.1.0-rc.1", path = "../adapter-conformance" }
+agentpatrol-adapter-conformance = { version = "0.1.0-rc.2", path = "../adapter-conformance" }
 agentpatrol-adapter-workspace = { workspace = true, features = ["testing"] }
 # Signs the test Rule Packs a fixture Rule Feed serves, with the development
 # keys a test build pins in place of the release keys. A shipped daemon is
