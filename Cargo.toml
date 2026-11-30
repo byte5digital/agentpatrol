@@ -17,7 +17,7 @@ members = [
 # as `rust-version`, as the specification requires; `rust-toolchain.toml` pins
 # the same version for CI.
 [workspace.package]
-version = "0.1.0"
+version = "0.1.0-rc.1"
 edition = "2024"
 rust-version = "1.98.1"
 license = "Apache-2.0"
@@ -25,11 +25,11 @@ repository = "https://github.com/byte5digital/agentpatrol"
 authors = ["The AgentPatrol contributors"]
 
 [workspace.dependencies]
-agentpatrol-core = { version = "0.1.0", path = "crates/core" }
-agentpatrol-ipc = { version = "0.1.0", path = "crates/ipc" }
-agentpatrol-adapter-claude-code = { version = "0.1.0", path = "crates/adapters/claude-code" }
-agentpatrol-adapter-codex = { version = "0.1.0", path = "crates/adapters/codex" }
-agentpatrol-adapter-workspace = { version = "0.1.0", path = "crates/adapters/workspace" }
+agentpatrol-core = { version = "0.1.0-rc.1", path = "crates/core" }
+agentpatrol-ipc = { version = "0.1.0-rc.1", path = "crates/ipc" }
+agentpatrol-adapter-claude-code = { version = "0.1.0-rc.1", path = "crates/adapters/claude-code" }
+agentpatrol-adapter-codex = { version = "0.1.0-rc.1", path = "crates/adapters/codex" }
+agentpatrol-adapter-workspace = { version = "0.1.0-rc.1", path = "crates/adapters/workspace" }
 
 # Debug and test builds keep line tables for the workspace's own crates, so a
 # backtrace names file and line, and no debug info for dependencies: nobody
