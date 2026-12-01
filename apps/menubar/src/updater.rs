@@ -11,7 +11,7 @@
 //! the new version (spec section 9.5).
 //!
 //! The pinned key is byte5's updater key (spec section 9.8, key id
-//! `7539592E07DACF55`), whose secret half lives only in the `release`
+//! `DB66F6E0C5F57BBC`), whose secret half lives only in the `release`
 //! environment. A development pair under `apps/menubar/development-keys/`
 //! serves the tests and the CI bundle alone: its public half reaches a build
 //! only through the configuration override beside it, and the release bundle

@@ -36,7 +36,7 @@ const DEVELOPMENT_OVERRIDE: &str = include_str!("../development-keys/tauri.devel
 
 /// The key id of byte5's updater key, as the owner noted it when the pair was
 /// generated.
-const RELEASE_KEY_ID: &str = "7539592E07DACF55";
+const RELEASE_KEY_ID: &str = "DB66F6E0C5F57BBC";
 
 /// The public half of the development updater key, as the override pins it:
 /// base64 of the whole minisign `.pub` file.

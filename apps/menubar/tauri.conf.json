@@ -69,7 +69,7 @@
   },
   "plugins": {
     "updater": {
-      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDc1Mzk1OTJFMDdEQUNGNTUKUldSVno5b0hMbGs1ZGN4aHYzWmxuY29tSzdGNVg5UTFSaWNzOElvK056NjIvS1diZmFkMjg0QU8K",
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IERCNjZGNkUwQzVGNTdCQkMKUldTOGUvWEY0UFptMncxQnR0WFJybS9ac1BINDBOU2dITXpyM3Y2RFdUSnV5cVF3ZzhDNkV1Y2sK",
       "endpoints": [
         "https://github.com/byte5digital/agentpatrol/releases/latest/download/latest.json"
       ]
